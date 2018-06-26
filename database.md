@@ -7,10 +7,17 @@
 | ジャンル |  |
 | 住所 | str |
 | メニューテーブルID |  |
-| 始業時間 | DATE |
-| 終業時間 | DATE |
+| 月曜営業時間 | List<timespantable> |
+| 火曜～日曜営業時間 | List<timespantable> |
 | 閉店 | boolean |
 | (閉店日) | DATE |
+
+- タイムスパンテーブル
+| key | type |
+----|---- 
+| 始業時間 | TIME |
+| 終業時間 | TIME |
+
 
 - ジャンルテーブル  
 
