@@ -4,26 +4,27 @@
 ----|---- 
 | 店ID | int |
 | 店名 | str |
-| ジャンル |  |
 | 住所 | str |
-| メニューテーブルID |  |
-| 月曜営業時間 | List<timespantable> |
-| 火曜～日曜営業時間 | List<timespantable> |
-| 閉店 | boolean |
-| (閉店日) | DATE |
+| 月曜営業時間 | String |
+| 火曜～日曜営業時間 | String |
+| 閉店（後） | boolean |
+| (閉店日)（後） | DATE |
+| メニューテーブルID（未定） |  |
+| タグ（未定） |  |
 
 - タイムスパンテーブル
+
 | key | type |
 ----|---- 
 | 始業時間 | TIME |
 | 終業時間 | TIME |
 
 
-- ジャンルテーブル  
+- タグテーブル(仮)
 
 | key | type |
 ----|---- 
-| ジャンルテーブルID | int | 
+| タグルID | int | 
 | 店ID | int | 
 | ジャンル名 | str | 
 
