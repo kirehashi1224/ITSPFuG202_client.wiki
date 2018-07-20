@@ -5,7 +5,8 @@
 | 店ID | int |
 | 店名 | str |
 | 住所 | str |
-| 月曜営業時間 | String（曜日カンマ区切り、timespanスラッシュ区切り、開始・終了間セミコロン区切り）|
+| 営業時間 | String（曜日カンマ区切り、timespanスラッシュ区切り、開始・終了間セミコロン区切り）|
+| webページ | String（Nullable） |
 | 閉店（後） | boolean |
 | (閉店日)（後） | DATE |
 | メニューテーブルID（未定） |  |
